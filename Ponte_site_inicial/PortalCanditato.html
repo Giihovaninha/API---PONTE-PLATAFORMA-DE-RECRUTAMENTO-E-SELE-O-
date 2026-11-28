@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="portaldocandidato.css">
+    <title>Portal do Candidato</title>
+</head>
+<body class="candidate-portal">
+    <nav class="navbar bg-body-tertiary">
+        <div class="container-fluid">
+         <a class="brand" href="index.html"><span class="brand-mark">▮▮▮</span> Ponte</a>
+        </div>
+    </nav>
+
+    <aside class="sidebar fixed-left">
+    <nav class="navigation fixed-top">
+
+        <a href="candidaturas.html" class="nav-link">
+        <span>⌂</span>
+        Candidaturas
+        </a>
+        <hr>
+
+        <a href="MeuPerfil.html" class="nav-link active">
+            <span>▧</span>
+            Meu Perfil
+        </a>
+        <hr>
+
+        <a href="Vagas.html" class="nav-link">
+            <span>▧</span>
+            Vagas
+        </a>
+        <hr>
+
+        <a href="index.html" class="nav-link">
+            <span>⇄</span>
+            Sair
+        </a>
+    </nav>  
+
+    <!--Rodapé do menu-->
+    <div class="sidebar-footer">
+        <span>PONTE</span>
+
+        <p>O seu portal de vagas, que faz a <strong>ponte</strong> vaga que você precisa</p>
+    </div>
+    </aside>
+
+    <!--CABEÇALHO-->
+    <header class="topbar">
+        <span class="eyebrow dark">ÁREA DO CANDIDATO</span>
+        <div class="profile-heading">
+            <h2>Nome do candidato</h2>
+            <a class="buttonEditProfile" href="EditarPerfil.html">Editar Perfil</a>
+        </div>
+        <p class="profile-role">Cargo/Atuação</p>
+        <div class="profile-contacts">
+            <span>(xx) 99999-9999</span>
+            <a id="linkedin-btn" href="https://linkedin.com">LinkedIn</a>
+            <a id="email-btn" href="mailto:"><strong>Email</strong></a>
+        </div>
+    </header>
+    <main class="candidate-content">
+        <section class="welcome-message">
+            <h1>Olá Candidato!</h1>
+            <p>Seu próximo passo profissional pode estar mais perto do que você imagina.</p>
+        </section>
+        <section class="professional-summary">
+            <h2>Resumo Profissional</h2>
+            <label for="mensagem">Mensagem:</label>
+            <p>Insira aqui o seu resumo profissional: </p>
+            <textarea id="mensagem" name="mensagem" rows="4" cols="40" maxlength="300"></textarea>
+            <button class="summary-button">Inserir Resumo</button>
+            <hr>
+         <section class="professional-summary">
+            <h2>Formação Acadêmica</h2>
+            <label for="mensagem">Mensagem:</label>
+            <p>Insira aqui um resumo da sua formação acadêmica, destacando cursos<p></p>
+            <textarea id="mensagem" name="mensagem" rows="4" cols="40" maxlength="300"></textarea>
+            <a href="Inserir formação acadêmica" class="summary-button">Inserir Formação</a>
+            <hr>   
+        </section>
+    </main>
+
+    
+</main>
+
+</body>
+</html>
