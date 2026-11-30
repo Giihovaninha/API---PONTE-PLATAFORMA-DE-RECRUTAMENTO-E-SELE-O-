@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cadastro | Ponte</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="auth">
+    <aside class="aside">
+      <a class="brand" href="index.html" style="color:#fff">
+        <span class="bm">▮▮▮</span> Ponte</a>
+      <div>
+        <span class="eyebrow" style="color:#fff">NOVOS CAMINHOS COMEÇAM AQUI</span>
+        <h1>Seu próximo encontro pode transformar sua carreira.</h1>
+          <p>Crie sua conta e encontre conexões profissionais que fazem sentido para seus objetivos.</p>
+        </div>
+      <strong class="proof" style="font-size:12px">Potencial, propósito e novas oportunidades.</strong>
+    </aside>
+  <section class="main">
+    <div class="box">
+      <span class="eyebrow">BEM-VINDO À PONTE</span>
+      <h2>Crie sua conta</h2>
+        <p style="margin:0">Escolha como deseja usar a Ponte</p>
+        <div class="sw">
+          <button type="button" class="on" data-acc="c">Candidato</button>
+          <button type="button" data-acc="e">Empresa</button>
+        </div>
+      <form data-f="cad">
+        <div class="grid">
+          <div data-for="c">
+            <label>Nome completo</label>
+            <input placeholder="Seu nome completo" required>
+          </div>
+        <div data-for="e" hidden>
+          <label>Razão social</label>
+          <input placeholder="Nome da empresa">
+        </div>
+      <div data-for="c">
+        <label>CPF</label>
+        <input placeholder="000.000.000-00" inputmode="numeric">
+      </div>
+    <div data-for="e" hidden>
+      <label>CNPJ</label>
+      <input placeholder="00.000.000/0000-00" inputmode="numeric">
+    </div>
+  <div class="full">
+    <label>E-mail</label>
+    <input type="email" placeholder="Digite seu e-mail" required>
+  </div>
+  <div>
+    <label>Telefone</label>
+    <input type="tel" placeholder="(00) 00000-0000">
+  </div>
+  <div>
+    <label>Região</label>
+    <select>
+      <option>Sudeste</option>
+      <option>Sul</option>
+      <option>Centro-Oeste</option>
+      <option>Nordeste</option>
+      <option>Norte</option>
+    </select>
+  </div>
+  <div class="full" data-for="c">
+    <label>LinkedIn e GitHub</label>
+    <input placeholder="Cole seus links profissionais">
+  </div>
+  <div class="full" data-for="e" hidden>
+    <label>LinkedIn da empresa</label>
+    <input placeholder="Cole o link da empresa">
+  </div>
+  <div>
+    <label>Senha</label>
+    <input type="password" placeholder="Crie uma senha" required>
+  </div>
+  <div>
+    <label>Confirmar senha</label>
+    <input type="password" placeholder="Repita sua senha" required>
+  </div>
+  </div>
+  <div id="fm">
+  </div>
+  <button class="btn sub">Criar conta</button>
+  </form>
+  <p class="bot">Já tem uma conta? <a href="login.html">Entrar</a>
+  </p>
+  </div>
+  </section>
+  </main>
+  <button class="pill" id="theme" aria-label="Alternar tema">◐</button>
+  <script src="js/app.js"></script>
+</body>
+</html>

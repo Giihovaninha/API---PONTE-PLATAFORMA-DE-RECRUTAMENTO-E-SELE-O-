@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Editar perfil da empresa | Ponte</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html" style="color:inherit">
+      <span class="bm">▮▮▮</span> Ponte</a>
+    <nav>
+      <a href="e-perfil.html" class="on">Meu perfil</a>
+      <a href="e-vagas.html" class="">Vagas</a>
+      <a href="index.html">Sair</a>
+    </nav>
+  </header>
+  <div class="wrap">
+    <h2>Editar perfil da empresa</h2>
+      <form data-f="save" data-back="e-perfil" class="card">
+        <div class="grid">
+          <div class="full">
+            <label>Razão social</label>
+            <input name="nome" value="Grupo Atlas">
+          </div>
+        <div>
+          <label>CNPJ</label>
+          <input value="12.345.678/0001-90">
+        </div>
+      <div>
+        <label>Região</label>
+        <input name="regiao" value="Sudeste">
+      </div>
+    <div class="full">
+      <label>Sobre</label>
+      <textarea name="sobre" rows="4">Empresa de serviços com foco em pessoas, propósito e crescimento sustentável.</textarea>
+    </div>
+  <div class="full">
+    <label>Links profissionais</label>
+    <input name="links" value="linkedin.com/company/grupo-atlas">
+  </div>
+  </div>
+  <div class="acts">
+    <button class="btn">Salvar alterações</button>
+    <a class="btn ghost" href="e-perfil.html">Cancelar</a>
+  </div>
+  </form>
+  </div>
+  <button class="pill" id="theme" aria-label="Alternar tema">◐</button>
+  <script src="js/app.js"></script>
+</body>
+</html>

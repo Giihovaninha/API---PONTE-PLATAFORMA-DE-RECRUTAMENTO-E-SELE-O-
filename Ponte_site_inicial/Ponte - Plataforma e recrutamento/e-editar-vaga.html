@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Editar vaga | Ponte</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html" style="color:inherit">
+      <span class="bm">▮▮▮</span> Ponte</a>
+    <nav>
+      <a href="e-perfil.html" class="">Meu perfil</a>
+      <a href="e-vagas.html" class="on">Vagas</a>
+      <a href="index.html">Sair</a>
+    </nav>
+  </header>
+  <div class="wrap">
+    <h2>Nova vaga</h2>
+      <form data-f="vaga" class="card">
+        <div class="grid">
+          <div class="full">
+            <label>Título da vaga</label>
+            <input name="t" value="" required>
+          </div>
+        <div>
+          <label>Local e modelo</label>
+          <input name="l" value="" required>
+        </div>
+      <div>
+        <label>Competências</label>
+        <input name="tg" value="">
+      </div>
+    <div class="full">
+      <label>Descrição</label>
+      <textarea rows="4" placeholder="Descreva responsabilidades e requisitos">
+      </textarea>
+  </div>
+  </div>
+  <div class="acts">
+    <button class="btn">Salvar vaga</button>
+    <a class="btn ghost" href="e-vagas.html">Cancelar</a>
+  </div>
+  </form>
+  </div>
+  <button class="pill" id="theme" aria-label="Alternar tema">◐</button>
+  <script src="js/app.js"></script>
+</body>
+</html>

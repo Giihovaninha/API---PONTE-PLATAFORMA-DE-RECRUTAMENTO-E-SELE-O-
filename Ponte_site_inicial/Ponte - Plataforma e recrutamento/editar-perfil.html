@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Editar perfil | Ponte</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html" style="color:inherit">
+      <span class="bm">▮▮▮</span> Ponte</a>
+    <nav>
+      <a href="perfil.html" class="on">Meu perfil</a>
+      <a href="vagas.html" class="">Vagas</a>
+      <a href="candidaturas.html" class="">Candidaturas</a>
+      <a href="index.html">Sair</a>
+    </nav>
+  </header>
+  <div class="wrap">
+    <h2>Editar perfil</h2>
+      <form data-f="save" data-back="perfil" class="card">
+        <div class="grid">
+          <div class="full">
+            <label>Nome completo</label>
+            <input name="nome" value="Marina Alves">
+          </div>
+        <div>
+          <label>Cargo ou área</label>
+          <input name="cargo" value="Profissional de Recursos Humanos">
+        </div>
+      <div>
+        <label>Região</label>
+        <input name="regiao" value="Sudeste">
+      </div>
+    <div class="full">
+      <label>Sobre</label>
+      <textarea name="sobre" rows="4">Profissional com foco em recrutamento, desenvolvimento de pessoas e comunicação interna.</textarea>
+    </div>
+  <div class="full">
+    <label>Competências (separadas por vírgula)</label>
+    <input name="skills" value="Comunicação, Organização, Gestão">
+  </div>
+  <div class="full">
+    <label>Links profissionais</label>
+    <input name="links" value="linkedin.com/in/marina-alves">
+  </div>
+  </div>
+  <div class="acts">
+    <button class="btn">Salvar alterações</button>
+    <a class="btn ghost" href="perfil.html">Cancelar</a>
+  </div>
+  </form>
+  </div>
+  <button class="pill" id="theme" aria-label="Alternar tema">◐</button>
+  <script src="js/app.js"></script>
+</body>
+</html>
